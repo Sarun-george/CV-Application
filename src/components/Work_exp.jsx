@@ -1,8 +1,9 @@
 function WorkExp() {
   return (
     <div>
+      <div className="work-exp">
       <h3>Work Experience</h3>
-      <form>
+      
         <label htmlFor="company">Company:</label>
         <input type="text" id="company" name="company" />
        
@@ -17,7 +18,8 @@ function WorkExp() {
 
         <label htmlFor="end-date">End Date:</label>
         <input type="date" id="end-date" name="end-date" />
-      </form>
+        
+      </div>
     </div>
   );
 }

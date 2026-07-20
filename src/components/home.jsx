@@ -4,9 +4,7 @@ function Home() {
   return (
     <div>
       <div className="topnav">
-        <Link  to="/">
-          CV Application
-        </Link>
+        <Link to="/">CV Application</Link>
       </div>
       <div className="app">
         <aside className="sidebar">
@@ -21,6 +19,7 @@ function Home() {
 
         <main className="main-content">
           <h1>Welcome</h1>
+          <div className="home-content"></div>
         </main>
       </div>
     </div>

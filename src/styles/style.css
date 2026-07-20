@@ -70,13 +70,16 @@ body{
 }
 
 .cv-form{
-    display: flex;
-    flex-direction: column;
-    width: 405px;
-    max-height: 673px;
+    width: 100%;
     margin-top: 30px;
     margin: 30px auto;
-    gap: 22px;
+    
+}
+
+.cv-form form{
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
 }
 
 .cv-form-title{
@@ -86,8 +89,9 @@ body{
 form{
     display: flex;
     flex-direction: column;
-    max-width: 400px;
-    margin-top: 10px;
+    width: 100%;
+    max-width: 420px;
+    margin: 10px auto;
     gap: 10px;
 }
 
@@ -97,6 +101,12 @@ input, textarea{
     border-radius: 4px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 } 
+
+.general-info, .education, .work-exp{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 
 .cv-submit {
     background-color: #b30303;

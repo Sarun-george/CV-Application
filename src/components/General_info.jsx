@@ -3,7 +3,7 @@ function GeneralInfo() {
     <div>
       <div className="general-info">
         <h3>General Information</h3>
-        <form>
+        
           <label htmlFor="name">Name:</label>
           <input type="text" id="name" name="name" required />
 
@@ -12,7 +12,7 @@ function GeneralInfo() {
 
           <label htmlFor="phone">Phone:</label>
           <input type="tel" id="phone" name="phone" required />
-        </form>
+        
       </div>
     </div>
   );

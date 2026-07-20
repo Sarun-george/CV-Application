@@ -3,7 +3,7 @@ function Education() {
     <div>
       <div className="education">
         <h3>Education</h3>
-        <form>
+        
           <label htmlFor="degree">Title of Study:</label>
           <input type="text" id="degree" name="degree" required />
 
@@ -12,7 +12,7 @@ function Education() {
 
           <label htmlFor="year">Date of Study:</label>
           <input type="text" id="year" name="year" required />
-        </form>
+        
       </div>
     </div>
   );
