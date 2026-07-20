@@ -1,17 +1,19 @@
+import { Link } from "react-router-dom";
+
 function Home() {
   return (
     <div>
       <div className="topnav">
-        <a className="active" href="#home.jsx">
+        <Link  to="/">
           CV Application
-        </a>
+        </Link>
       </div>
       <div className="app">
         <aside className="sidebar">
           <nav>
             <ul>
               <li>
-                <a href="#cv_form.jsx">Create CV</a>
+                <Link to="/cv_form">Create CV</Link>
               </li>
             </ul>
           </nav>
@@ -19,7 +21,6 @@ function Home() {
 
         <main className="main-content">
           <h1>Welcome</h1>
-          <p>This is the main content area.</p>
         </main>
       </div>
     </div>
