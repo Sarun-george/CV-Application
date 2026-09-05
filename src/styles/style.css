@@ -6,6 +6,7 @@
 
 body{
   font-family: "Kameron", serif;
+  background-color: lavenderblush;
 }
 
 /* Add a black background color to the top navigation */
@@ -67,12 +68,14 @@ body{
 .main-content {
   flex: 1;
   padding: 30px;
+  background-color: lavenderblush;
 }
 
 .cv-form{
     width: 100%;
     margin-top: 30px;
     margin: 30px auto;
+    background-color: lavenderblush;
     
 }
 
@@ -85,6 +88,8 @@ body{
 .cv-form-title{
   text-align: center;
   margin-top: 40px;
+  background-color: lavenderblush;
+
 }
 form{
     display: flex;
@@ -120,4 +125,45 @@ input, textarea{
 
 .cv-submit:hover {
     background-color: #8a0202;
+}
+
+.cv-data{
+  background-color: white;
+  width: 45%;
+  margin-top: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+.cv-data div{
+  padding-left: 15px;
+}
+
+.cv-data div p{
+  line-height: 1.9;
+}
+
+hr{
+  width: 98%;
+}
+
+.cv-label{
+  font-weight: bold;
+}
+
+.cv-edit{
+  background-color:#b30303;
+  display: inline-block;
+  text-align: center;
+  padding-top: 5px;
+  width: 65px;
+  height: 30px;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-left: 15px;
+  border: 1px solid black;
+  text-decoration: none;
+
 }
